@@ -1,0 +1,11 @@
+# Core dependencies for leo-sidelobe-gain
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+imageio>=2.31
+imageio-ffmpeg>=0.4.9  # For MP4 video export
+skyfield>=1.46
+cartopy>=0.22
+tqdm>=4.65  # Progress bars for parallel processing
+openpyxl>=3.1  # Excel file generation for batch summaries
